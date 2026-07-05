@@ -3,38 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perimeter Calculator</title>
+    <title>Document</title>
 </head>
 <body>
     <script>
-       
-        var choice = prompt("Welcome to Perimeter Calculator? \n Please enter your choice \n1. Perimeter of rectangle \n2. Perimeter of triangle \n3. Perimeter of circle \n4. Perimeter of square");
+        var choice = prompt("Welcome to Area calculator? \n Please enter your choice \n1. Area of rectangle \n2. Area of triangle \n3. Area of parallelogram");
         
         if(choice == '1'){
-            var l = prompt('Enter the length');
-            var b = prompt('Enter the breadth');
-            var result = 2 * (Number(l) + Number(b));
-            alert('The perimeter is ' + result);
+            var l = prompt('Enter the length')
+            var b = prompt('Enter the breadth')
+            var result = Number(1) * Number(b)
+            alert('The area is' + result)
         }
 
         if (choice == '2'){
-            var s1 = prompt('Enter the first side');
-            var s2 = prompt('Enter the second side');
-            var s3 = prompt('Enter the third side');
-            var result = Number(s1) + Number(s2) + Number(s3);
-            alert('The perimeter is ' + result);
+            var h = prompt('Enter the height')
+            var b = prompt('Enter the base')
+            var result = Number(h) * Number(b) / 2
+            alert('The area is' + result)
         }
-
+        
         if (choice == '3'){
-            var r = prompt('Enter the radius');
-            var result = 2 * 3.14 * Number(r);
-            alert('The perimeter (circumference) is ' + result);
+            var r = prompt('Enter the radius')
+            var result = 3.14 * Number(r) * Number(r)
+            alert('The area is' + result)
         }
 
         if (choice == '4'){
-            var s = prompt('Enter the side length');
-            var result = 4 * Number(s);
-            alert('The perimeter is ' + result);
+            var h = prompt('Enter the height')
+            var cb = prompt('Enter the corresponding base')
+            var result = Number(h) * Number(cb)
+            alert('The area is' + result)
         }
     </script>
 </body>
